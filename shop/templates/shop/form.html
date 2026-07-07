@@ -1,0 +1,13 @@
+{% extends "shop/base.html" %}
+{% load static %}
+{% block title %}Add Product{% endblock title %}
+
+{% block body %}
+<div class="m-h-80">
+    <form action="" method="post">
+        {% csrf_token %}
+        {{ form.as_p }}            
+            <button type="submit" class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none" style="color:#000">Add Product</button>
+
+     </form>
+     {% endblock body %}

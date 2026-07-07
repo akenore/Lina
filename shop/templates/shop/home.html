@@ -1,11 +1,12 @@
 {% extends 'shop/base.html' %}
+{% load static %}
 {% block title %}Home{% endblock title %}
 
 
 {% block body %}
 
 <div class="m-h-80">
-
+<a href="{% url 'add_product' %}" class="text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none" style="color:#000">Add Product</a>
 <table id="homeTable">
     <thead>
         <tr>
