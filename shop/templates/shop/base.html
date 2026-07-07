@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Lina - {% block title %}{% endblock title %}</title>
+     <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+
+     {% block extrastyle %}{% endblock extrastyle %}
+          
+</head>
+<body class="bg-green-50">
+     <nav class="bg-white shadow">
+          <div class="container mx-auto px-4">
+               <div class="flex justify-between h-16">
+                    <div class="flex items-center">
+                         <a href="/" class="text-xl font-bold text-gray-800">Lina</a>
+                    </div>
+                    <div class="flex items-center">
+                         <a href="{% url 'home' %}" class="text-gray-600 hover:text-gray-900">Home</a>
+                         <a href="{% url 'about' %}" class="text-gray-600 hover:text-gray-900 ml-4">About</a>
+                    </div>
+               </div>
+          </div>
+     </nav>
+     <div class="container mx-auto mt-4">
+          {% block body %}{% endblock body %}
+     </div>
+     <script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+     {% block extrajs %}{% endblock extrajs %}
+
+</body>
+</html>
